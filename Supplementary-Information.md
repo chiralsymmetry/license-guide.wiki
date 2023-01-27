@@ -68,7 +68,7 @@
        │
        ├[Yes] CC BY-SA 4.0
        │
-       └[No] "Require attribution?"
+       └[No] 5: "Require attribution?"
          │
          ├[Yes] CC BY 4.0
          │
